@@ -11,10 +11,6 @@ mod conversions;
 
 mod serde_impls;
 
-/// SNIP-12 typed data.
-// pub mod typed_data;
-// pub use typed_data::TypedData;
-
 // TODO: better namespacing of exports?
 mod codegen;
 pub use codegen::{
@@ -94,4 +90,5 @@ pub use types::{
 
 pub mod serde;
 
-// pub mod codec;
+pub mod byte_array;
+pub use byte_array::ByteArray;

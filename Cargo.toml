@@ -1,5 +1,11 @@
 [workspace]
-members = ["crates/felt", "crates/types", "crates/provider"]
+members = [
+    "crates/felt",
+    "crates/types",
+    "crates/provider",
+    "crates/serde",
+    "crates/cairo-types",
+]
 resolver = "2"
 
 [workspace.package]
@@ -45,6 +51,7 @@ tokio = "1.27.0"
 sai-felt = { path = "crates/felt" }
 sai-starknet-types = { path = "crates/types" }
 sai-starknet-provider = { path = "crates/provider" }
+sai-cairo-types = { path = "crates/cairo-types" }
 
 
 [workspace.lints.rust]
